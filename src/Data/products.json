@@ -1,0 +1,49 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Wireless Mouse",
+      "category": "Electronics",
+      "price": 25.99,
+      "stock": 120,
+      "rating": 4.5,
+      "brand": "LogiTech"
+    },
+    {
+      "id": 2,
+      "name": "Mechanical Keyboard",
+      "category": "Electronics",
+      "price": 79.99,
+      "stock": 60,
+      "rating": 4.7,
+      "brand": "KeyChron"
+    },
+    {
+      "id": 3,
+      "name": "Running Shoes",
+      "category": "Footwear",
+      "price": 59.99,
+      "stock": 200,
+      "rating": 4.3,
+      "brand": "Nike"
+    },
+    {
+      "id": 4,
+      "name": "Smart Watch",
+      "category": "Wearables",
+      "price": 199.99,
+      "stock": 45,
+      "rating": 4.6,
+      "brand": "Apple"
+    },
+    {
+      "id": 5,
+      "name": "Bluetooth Speaker",
+      "category": "Electronics",
+      "price": 49.99,
+      "stock": 80,
+      "rating": 4.4,
+      "brand": "JBL"
+    }
+  ]
+}

@@ -1,4 +1,3 @@
-import { use, useState } from "react";
 import { BrowserRouter } from "react-router-dom";
 import { Routes, Route } from "react-router-dom";
 import Navbar from "./Component/Navbar";
